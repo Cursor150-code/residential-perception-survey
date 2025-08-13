@@ -11,26 +11,42 @@
 
 // 🔧 STEP 1: Replace with YOUR Supabase project URL
 // Example format: https://YOUR-PROJECT-ID.supabase.co/storage/v1/object/public/street-images
-const SUPABASE_STORAGE_URL = "https://hsblghbczhayitazlhsh.supabase.co/storage/v1/object/public/street-images";
+const SUPABASE_STORAGE_URL = "https://zwwfalkxtzrwabfofhr.supabase.co/storage/v1/object/public/street-images";
 
 // 🔧 STEP 2: Replace with YOUR actual uploaded image filenames
 // Example filenames shown below - replace with your own image names
 const imageFilenames = [
-  "10188_103.828278905746_1.44319655784859.jpg",
-  "10396_103.687376020797_1.32301216979197.jpg", 
-  "10480_103.758699183904_1.31736295161644.jpg",
-  "10588_103.97534255475_1.37690724605747.jpg",
-  "11671_103.926255336454_1.361667093876.jpg",
-  "11678_103.929033696236_1.36726328070099.jpg",
-  "1169_103.947519225051_1.35667191963618.jpg",
-  "1957_103.63244556433_1.32337975029413.jpg",
-  "22758_103.679235704984_1.31254933504438.jpg"
-  // 🚨 IMPORTANT: Replace ALL filenames above with YOUR own image names!
-  // You need at least 10+ images for the survey to work properly
+  "3_113.896009_22.571401.jpg",
+  "30_114.034388_22.529360.jpg",
+  "31_114.034560_22.529273.jpg",
+  "34_114.034841_22.528972.jpg",
+  "35_114.033840_22.529449.jpg",
+  "36_114.033737_22.529296.jpg",
+  "37_114.033635_22.529144.jpg",
+  "38_114.034938_22.529092.jpg",
+  "4_113.896009_22.571737.jpg",
+  "40_114.034313_22.529163.jpg",
+  "41_114.034409_22.529319.jpg",
+  "43_114.020729_22.553337.jpg",
+  "44_114.020588_22.553213.jpg",
+  "45_114.020448_22.553089.jpg",
+  "46_114.020307_22.552965.jpg",
+  "47_114.020163_22.552845.jpg",
+  "48_114.020015_22.552728.jpg",
+  "49_114.019850_22.552653.jpg",
+  "5_113.896144_22.571606.jpg",
+  "6_113.896235_22.571591.jpg",
+  "69_114.021103_22.553570.jpg",
+  "7_113.896102_22.571724.jpg",
+  "70_114.021038_22.553610.jpg",
+  "8_113.895750_22.570987.jpg",
+  "9_113.895955_22.571145.jpg"
+  // ✅ 已更新为你的25个街景图片文件名
+  // 这些图片已上传到 Supabase Storage
 ];
 
 // 🔧 STEP 3: Automatically generate full URLs (no need to edit this part)
-export const streetImages = imageFilenames.map(filename => `${SUPABASE_STORAGE_URL}//${filename}`);
+export const streetImages = imageFilenames.map(filename => `${SUPABASE_STORAGE_URL}/${filename}`);
 
 
 // Function to get random images for questions
